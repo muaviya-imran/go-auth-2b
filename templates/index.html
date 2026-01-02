@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{.title}}</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-100 min-h-screen">
+    <div class="container mx-auto px-4 py-8">
+      <div class="max-w-4xl mx-auto">
+        <h1 class="text-4xl font-bold text-center mb-8 text-gray-800">
+          Go Auth System
+        </h1>
+
+        <div class="bg-white rounded-lg shadow-md p-8 mb-8">
+          <h2 class="text-2xl font-semibold mb-4">Authentication Methods</h2>
+          <p class="text-gray-600 mb-6">
+            This system supports multiple authentication methods with session
+            management:
+          </p>
+
+          <div class="grid md:grid-cols-2 gap-6 mb-8">
+            <div class="border rounded-lg p-4">
+              <h3 class="text-lg font-semibold mb-2">Email Authentication</h3>
+              <p class="text-gray-600 mb-4">
+                Traditional email and password login
+              </p>
+              <ul class="text-sm text-gray-500 space-y-1">
+                <li>• Authenticated when email exists</li>
+                <li>• Profile complete when email verified</li>
+              </ul>
+            </div>
+
+            <div class="border rounded-lg p-4">
+              <h3 class="text-lg font-semibold mb-2">Wallet Authentication</h3>
+              <p class="text-gray-600 mb-4">
+                Connect with MetaMask or crypto wallet
+              </p>
+              <ul class="text-sm text-gray-500 space-y-1">
+                <li>• MetaMask signature verification</li>
+                <li>• Always authenticated</li>
+                <li>• Profile complete when email bound & verified</li>
+                <li>• Secure cryptographic proof of ownership</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="border rounded-lg p-4 bg-blue-50">
+            <h3 class="text-lg font-semibold mb-2">Hybrid Authentication</h3>
+            <p class="text-gray-600 mb-4">
+              Best of both worlds - email + wallet
+            </p>
+            <ul class="text-sm text-gray-500 space-y-1">
+              <li>• Authenticated when both email and wallet exist</li>
+              <li>• Profile complete when email verified and wallet bound</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="text-center space-x-4">
+          <a
+            href="/login"
+            class="bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded-lg inline-block transition"
+          >
+            Login
+          </a>
+          <a
+            href="/register"
+            class="bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg inline-block transition"
+          >
+            Register
+          </a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
